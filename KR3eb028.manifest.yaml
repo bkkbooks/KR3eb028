@@ -1,0 +1,227 @@
+canonical_identifier: bkk:krp/KR3eb028/v1
+canonical_location: https://kanripo.org/bkk/KR3eb028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 諸脈主病詩
+  identifiers:
+    krp: KR3eb028
+  tags:
+    kr-categories: KR3eb
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb028.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eb028_000.yaml, hash: 'sha256:f34518b52a0dd3dda0ee8d4fe6f4d34e2b5d7c71cef04f1a0b68254570a5bcc3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eb028_000.markers.yaml, hash: 'sha256:f5da18445e004dc2717aeb773607d905610f8d3012405752594cf84b18e2e6c6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 7245
+  label: 正文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d4
+    span:
+    - body
+    - 84
+    - 1011
+  label: 浮
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d5
+    span:
+    - body
+    - 1011
+    - 1990
+  label: 沉
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d6
+    span:
+    - body
+    - 1990
+    - 3373
+  label: 遲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d7
+    span:
+    - body
+    - 3373
+    - 3517
+  label: 滑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d8
+    span:
+    - body
+    - 3517
+    - 3686
+  label: 澀
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d9
+    span:
+    - body
+    - 3686
+    - 3763
+  label: 人迎
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d10
+    span:
+    - body
+    - 3763
+    - 3931
+  label: 氣口
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d11
+    span:
+    - body
+    - 3931
+    - 4055
+  label: 陽維
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d12
+    span:
+    - body
+    - 4055
+    - 4240
+  label: 陰維
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d13
+    span:
+    - body
+    - 4240
+    - 4352
+  label: 陽蹺
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d14
+    span:
+    - body
+    - 4352
+    - 4461
+  label: 陰蹺
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d15
+    span:
+    - body
+    - 4461
+    - 4561
+  label: 督
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d16
+    span:
+    - body
+    - 4561
+    - 4690
+  label: 任
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d17
+    span:
+    - body
+    - 4690
+    - 4809
+  label: 沖
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d18
+    span:
+    - body
+    - 4809
+    - 4913
+  label: 帶
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d19
+    span:
+    - body
+    - 4913
+    - 5213
+  label: 附錄運功規法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d20
+    span:
+    - body
+    - 5213
+    - 5441
+  label: 南北規中引
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d21
+    span:
+    - body
+    - 5441
+    - 5812
+  label: 南旋式
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb028_jc_000-d2d22
+    span:
+    - body
+    - 5812
+    - 7245
+  label: 北旋式
+  type: section
+  level: 2
+hash: sha256:5ee251bb324fd38602a2f8f9dcb25cd4802a6886f771bd437457f9833ebd4933
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
