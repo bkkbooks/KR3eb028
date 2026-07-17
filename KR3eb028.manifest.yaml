@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eb028_000.yaml, hash: 'sha256:64af151ab0ea51794296cf0e3248d8e43743119365c1627bde987f0de9f44e2b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb028_000.markers.yaml, hash: 'sha256:1e8acb1fa65c980a256cf8afb7ed02648dd45e6e6dcee1d754a2923e0d1e241d'}
+  - {seq: 0, role: markers, filename: assets/KR3eb028_000.markers.yaml, hash: 'sha256:116887f27b9ca3bb3bab55e9be1f1561c5221c5ae90bd13270c763ce1a181cb7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -221,7 +221,7 @@ table_of_contents:
   label: 北旋式
   type: section
   level: 2
-hash: sha256:c84b3cc0de3e83ad97cce6f2553bbcfd5ab60a77cf371b5fd1a319421496e246
+hash: sha256:8c9b37afda5ed3cb48f503f7c1575413a22f8f7c620458dccf773978a106f108
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eb028_000-jc.yaml, hash: 'sha256:1d84bc7c961b86fbf739d9b4b65210671c5c7d3e8d61d5a5243d60f7e7a09a1c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb028_000-jc.markers.yaml, hash: 'sha256:48aafabcf8d127764ae6ad7085d08c3ac319d441518dff89fe93be410fdfb30a'}
+  - {seq: 0, role: markers, filename: assets/KR3eb028_000-jc.markers.yaml, hash: 'sha256:cdf95ef1090839abaf05310d6e2721cb6d9407da11e404d3782c62ea0e41350a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -221,4 +221,4 @@ table_of_contents:
   label: 北旋式
   type: section
   level: 2
-hash: sha256:25ec48c2e3a202960572379079392d9c0a2ba242f4db6929de4f9ff5072a75b9
+hash: sha256:1747f693b8b3b15f5a37b518991ecb4942db4ca98123dea48b2ea29165680133
